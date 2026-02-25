@@ -39,7 +39,8 @@ object first {
 
 
 
-    val res=df1.select(regexp_extract(col("email"),"\\.([a-z]+)",1)).show()
+    //val res=
+      df1.select(regexp_extract(col("email"),"\\.([a-z]+)",1)).show()
 
 
 
